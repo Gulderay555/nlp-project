@@ -1,0 +1,21 @@
+pair_id,resume_id,vacancy_id,resume_text,vacancy_text,label
+1,r_java_1,v_java_1,"Java разработчик 5 лет. Spring Boot, REST, SQL (PostgreSQL/Oracle), Kafka, микросервисы, Docker, CI/CD.","Ищем Backend Java разработчика. Требования: Java, Spring Boot, SQL, Kafka, Docker. Плюс: микросервисы.",1
+2,r_java_1,v_java_2,"Java разработчик 5 лет. Spring Boot, REST, SQL (PostgreSQL/Oracle), Kafka, микросервисы, Docker, CI/CD.","Нужен Android разработчик: Kotlin, Android SDK, Compose, MVVM, Room.",0
+3,r_java_2,v_java_1,"Java/Kotlin. Spring, Hibernate, SQL, Redis, Kafka. Писал интеграции и сервисы, unit тесты, code review.","Ищем Backend Java разработчика. Требования: Java, Spring Boot, SQL, Kafka, Docker. Плюс: микросервисы.",1
+4,r_java_2,v_ds_1,"Java/Kotlin. Spring, Hibernate, SQL, Redis, Kafka. Писал интеграции и сервисы, unit тесты, code review.","Data Scientist: Python, pandas, scikit-learn, статистика, ML, NLP.",0
+5,r_ds_1,v_ds_1,"ML инженер. Python, pandas, numpy, scikit-learn, NLP (TF-IDF), Streamlit, Docker. Классификация текстов.","Data Scientist: Python, pandas, scikit-learn, статистика, ML, NLP.",1
+6,r_ds_1,v_java_1,"ML инженер. Python, pandas, numpy, scikit-learn, NLP (TF-IDF), Streamlit, Docker. Классификация текстов.","Ищем Backend Java разработчика. Требования: Java, Spring Boot, SQL, Kafka, Docker. Плюс: микросервисы.",0
+7,r_ds_2,v_ds_2,"Аналитик данных. Python, SQL, визуализация, базовый ML, A/B тесты, отчёты.","Data Analyst: SQL, Python, BI, A/B тесты, отчётность, коммуникации.",1
+8,r_ds_2,v_java_2,"Аналитик данных. Python, SQL, визуализация, базовый ML, A/B тесты, отчёты.","Нужен Android разработчик: Kotlin, Android SDK, Compose, MVVM, Room.",0
+9,r_qa_1,v_qa_1,"QA Engineer. Тестирование API, Postman, написание тест-кейсов, базовый SQL, баг-трекинг.","Ищем QA инженера: тестирование API, Postman, SQL, тест-кейсы, Jira.",1
+10,r_qa_1,v_devops_1,"QA Engineer. Тестирование API, Postman, написание тест-кейсов, базовый SQL, баг-трекинг.","DevOps: Kubernetes, Helm, Docker, CI/CD, мониторинг, Linux.",0
+11,r_devops_1,v_devops_1,"DevOps инженер. Docker, Kubernetes, Helm, GitLab CI/CD, Linux, мониторинг Prometheus/Grafana.","DevOps: Kubernetes, Helm, Docker, CI/CD, мониторинг, Linux.",1
+12,r_devops_1,v_ds_2,"DevOps инженер. Docker, Kubernetes, Helm, GitLab CI/CD, Linux, мониторинг Prometheus/Grafana.","Data Analyst: SQL, Python, BI, A/B тесты, отчётность, коммуникации.",0
+13,r_java_3,v_java_3,"Backend. Java, Spring, SQL, Redis. Опыт с микросервисами ограниченный, Kafka изучаю.","Backend: Java, Spring, SQL, Redis. Желательно Kafka и микросервисы.",1
+14,r_java_3,v_devops_1,"Backend. Java, Spring, SQL, Redis. Опыт с микросервисами ограниченный, Kafka изучаю.","DevOps: Kubernetes, Helm, Docker, CI/CD, мониторинг, Linux.",0
+15,r_android_1,v_java_1,"Android разработчик. Kotlin, Compose, MVVM, Retrofit, Room. Работа с REST API.","Ищем Backend Java разработчика. Требования: Java, Spring Boot, SQL, Kafka, Docker. Плюс: микросервисы.",0
+16,r_android_1,v_java_2,"Android разработчик. Kotlin, Compose, MVVM, Retrofit, Room. Работа с REST API.","Нужен Android разработчик: Kotlin, Android SDK, Compose, MVVM, Room.",1
+17,r_pm_1,v_pm_1,"Project manager. Планирование, коммуникации, Scrum/Kanban, постановка задач, риски, отчётность.","Product/Project manager: Scrum, коммуникации, аналитика требований, координация команды.",1
+18,r_pm_1,v_ds_1,"Project manager. Планирование, коммуникации, Scrum/Kanban, постановка задач, риски, отчётность.","Data Scientist: Python, pandas, scikit-learn, статистика, ML, NLP.",0
+19,r_java_2,v_java_3,"Java/Kotlin. Spring, Hibernate, SQL, Redis, Kafka. Писал интеграции и сервисы, unit тесты, code review.","Backend: Java, Spring, SQL, Redis. Желательно Kafka и микросервисы.",1
+20,r_ds_1,v_ds_2,"ML инженер. Python, pandas, numpy, scikit-learn, NLP (TF-IDF), Streamlit, Docker. Классификация текстов.","Data Analyst: SQL, Python, BI, A/B тесты, отчётность, коммуникации.",0

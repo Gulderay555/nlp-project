@@ -1,0 +1,8 @@
+services:
+  jupyter:
+    build: .
+    ports:
+      - "7777:8888"
+    volumes:
+      - ./:/app
+    working_dir: /app
